@@ -133,6 +133,9 @@ export default function App() {
           <CelebrationShell
             renderForm={(onStart) => (
               <>
+                <Helmet>
+                  <link rel="canonical" href="https://celebration-wishes.vercel.app/" />
+                </Helmet>
                 <BirthdayForm onStart={onStart} />
                 <OccasionLinks />
               </>
